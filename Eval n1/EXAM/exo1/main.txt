@@ -1,0 +1,5 @@
+*la fonction surprise c pour verifier que ya au moins un caractere dans la chaine S 
+Si c le cas elle retourne true (vrai)
+sinon le resultat c false(faux)
+en gros c comme si elle répond  à la question ya t-il au moins une lettre dans la chaine s 
+surprise annexe verifie le premier caractere ((s[0])) si le caractere est une lettre on retourne true sinon ON Verifie le reste de la chaine avec Surprise(s[1:])
